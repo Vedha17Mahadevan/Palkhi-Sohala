@@ -108,7 +108,7 @@ export const ShivaWarkariStory: React.FC = () => {
 
   return (
     <section id="shiva-content" className="tradition-section tradition-origins-section chapter-origins-editorial">
-      
+
       {/* Subtle Faded Heritage Margin Watermarks (Opacity ~3%) */}
       <div className="editorial-margin-watermark left" aria-hidden="true">
         <span className="watermark-flower">❀</span>
@@ -139,7 +139,7 @@ export const ShivaWarkariStory: React.FC = () => {
             <div className="foundation-text-pane">
               <div>
                 <span className="origins-section-label">Ancient Legends &amp; Beliefs</span>
-                
+
                 <div className="shiva-intro-text-flow">
                   <p className="origins-lead-text">
                     According to ancient legends and the beliefs of the Warkari tradition, Lord Shiva (Mahadev) is regarded as the first Warkari. It is believed that when Lord Vishnu, in the form of Lord Vitthal, stood on the brick offered by the devotee Pundalik, Lord Shiva longed to have his divine darshan.
@@ -149,7 +149,7 @@ export const ShivaWarkariStory: React.FC = () => {
                   </p>
                 </div>
               </div>
-              
+
               <div className="foundation-era-inline-badge">
                 <span className="era-badge-dot">●</span>
                 <span className="era-badge-text">The Sacred Pilgrimage</span>
@@ -158,9 +158,9 @@ export const ShivaWarkariStory: React.FC = () => {
 
             <div className="foundation-media-pane">
               <div className="foundation-image-blend-wrapper">
-                <img 
-                  src={shivaPilgrimageImg} 
-                  alt="Lord Shiva – The First Warkari" 
+                <img
+                  src={shivaPilgrimageImg}
+                  alt="Lord Shiva – The First Warkari"
                   className="foundation-blend-img"
                   loading="eager"
                   decoding="async"
@@ -231,9 +231,9 @@ export const ShivaWarkariStory: React.FC = () => {
 
                   {/* Circular Portrait with Gold Border (Refined, smaller diameter ~74px) */}
                   <div className="shiva-node-avatar-frame">
-                    <img 
-                      src={milestone.image} 
-                      alt={milestone.title} 
+                    <img
+                      src={milestone.image}
+                      alt={milestone.title}
                       className="shiva-node-avatar-img"
                       loading="lazy"
                       decoding="async"
@@ -261,14 +261,14 @@ export const ShivaWarkariStory: React.FC = () => {
 
       {/* Interactive Milestone Details Modal - Mounted via Portal directly into document.body */}
       {activeMilestone && createPortal(
-        <div 
+        <div
           className="shiva-modal-backdrop"
           onClick={() => setActiveMilestone(null)}
           role="dialog"
           aria-modal="true"
           aria-labelledby="shiva-modal-title"
         >
-          <div 
+          <div
             className="shiva-modal-card parchment-card"
             onClick={(e) => e.stopPropagation()}
           >
@@ -279,9 +279,9 @@ export const ShivaWarkariStory: React.FC = () => {
             <div className="card-corner-ornament br" aria-hidden="true">❦</div>
 
             {/* Close Button */}
-            <button 
+            <button
               ref={closeBtnRef}
-              type="button" 
+              type="button"
               className="shiva-modal-close-btn"
               onClick={() => setActiveMilestone(null)}
               aria-label="Close milestone details"
@@ -292,9 +292,9 @@ export const ShivaWarkariStory: React.FC = () => {
             <div className="shiva-modal-grid">
               {/* Left / Top: Prominent Milestone Image */}
               <div className="shiva-modal-image-pane">
-                <img 
-                  src={activeMilestone.image} 
-                  alt={activeMilestone.title} 
+                <img
+                  src={activeMilestone.image}
+                  alt={activeMilestone.title}
                   className="shiva-modal-featured-img"
                 />
                 <div className="shiva-modal-img-overlay" aria-hidden="true"></div>
@@ -310,14 +310,14 @@ export const ShivaWarkariStory: React.FC = () => {
                   {activeMilestone.title}
                 </h3>
                 <div className="divider-split-gold mini" style={{ margin: '0.6rem 0 1.2rem 0' }}></div>
-                
+
                 <p className="shiva-modal-desc">
                   {activeMilestone.detailText}
                 </p>
 
                 <div className="shiva-modal-footer">
-                  <button 
-                    type="button" 
+                  <button
+                    type="button"
                     className="btn-shiva-modal-dismiss"
                     onClick={() => setActiveMilestone(null)}
                   >
