@@ -51,7 +51,7 @@ const EVOLUTION_MILESTONES: Milestone[] = [
 export const OriginsSection: React.FC = () => {
   return (
     <section id="origins-content" className="tradition-section tradition-origins-section chapter-origins-editorial">
-      
+
       {/* Subtle Faded Heritage Margin Watermarks (Opacity ~3%) */}
       <div className="editorial-margin-watermark left" aria-hidden="true">
         <span className="watermark-flower">❀</span>
@@ -84,7 +84,7 @@ export const OriginsSection: React.FC = () => {
               <p className="origins-lead-text">
                 The tradition of undertaking the Wari (pilgrimage) to Pandharpur on foot is very ancient. Historical references indicate that it existed as early as the 13th century.
               </p>
-              
+
               <div className="foundation-era-inline-badge">
                 <span className="era-badge-dot">●</span>
                 <span className="era-badge-text">13th Century Historical Records</span>
@@ -93,9 +93,9 @@ export const OriginsSection: React.FC = () => {
 
             <div className="foundation-media-pane">
               <div className="foundation-image-blend-wrapper">
-                <img 
-                  src={sunsetPilgrimageImg} 
-                  alt="The Tradition of the Pandharpur Wari" 
+                <img
+                  src={sunsetPilgrimageImg}
+                  alt="The Tradition of the Pandharpur Wari"
                   className="foundation-blend-img"
                   loading="lazy"
                   decoding="async"
@@ -126,12 +126,12 @@ export const OriginsSection: React.FC = () => {
             <div className="saint-profile-card parchment-card">
               <div className="card-corner-ornament tl">❦</div>
               <div className="card-corner-ornament tr">❦</div>
-              
+
               <div className="profile-card-top">
                 <div className="profile-avatar-frame">
-                  <img 
-                    src={dnyaneshwarImg} 
-                    alt="Sant Dnyaneshwar" 
+                  <img
+                    src={dnyaneshwarImg}
+                    alt="Sant Dnyaneshwar"
                     className="profile-avatar-img"
                     onError={(e) => {
                       (e.target as HTMLElement).style.display = 'none';
@@ -167,9 +167,9 @@ export const OriginsSection: React.FC = () => {
 
               <div className="profile-card-top">
                 <div className="profile-avatar-frame">
-                  <img 
-                    src={tukaramImg} 
-                    alt="Sant Tukaram Maharaj" 
+                  <img
+                    src={tukaramImg}
+                    alt="Sant Tukaram Maharaj"
                     className="profile-avatar-img"
                     onError={(e) => {
                       (e.target as HTMLElement).style.display = 'none';
@@ -249,9 +249,9 @@ export const OriginsSection: React.FC = () => {
                   {/* Circular Portrait with Gold Border */}
                   <div className="milestone-portrait-container">
                     <div className="milestone-portrait-frame">
-                      <img 
-                        src={milestone.image} 
-                        alt={milestone.name} 
+                      <img
+                        src={milestone.image}
+                        alt={milestone.name}
                         className="milestone-portrait-img"
                         loading="lazy"
                         decoding="async"
