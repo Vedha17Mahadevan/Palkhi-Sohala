@@ -48,8 +48,8 @@ export const MuseumTraditionHero: React.FC = React.memo(() => {
 
               {/* Action Button */}
               <div className="museum-btn-group">
-                <button 
-                  className="museum-btn-primary" 
+                <button
+                  className="museum-btn-primary"
                   onClick={() => navigateTo('/tradition')}
                   onMouseEnter={() => prefetchRoute('/tradition')}
                   aria-label="Explore the Culture"
@@ -63,11 +63,11 @@ export const MuseumTraditionHero: React.FC = React.memo(() => {
             {/* Right Side (60%): Cinematic Wari Exhibition Artwork */}
             <div className="museum-visual-panel">
               <div className="museum-image-frame">
-                <img 
-                  src={getCloudinaryUrl('tradition', { width: 800, dpr: false })} 
+                <img
+                  src={getCloudinaryUrl('tradition', { width: 800, dpr: false })}
                   srcSet={getCloudinarySrcSet('tradition', [480, 800, 1200])}
                   sizes="(max-width: 900px) 92vw, 58vw"
-                  alt="Pandharpur Wari Tradition Digital Exhibition artwork" 
+                  alt="Pandharpur Wari Tradition Digital Exhibition artwork"
                   className="museum-hero-image"
                   loading="lazy"
                   decoding="async"

@@ -812,9 +812,10 @@ ul {
   margin-top: 1px;
 }
 
-/* --- Simple 7-Chapters Dropdown Styling --- */
+/* --- Simple Chapters Dropdown Styling --- */
 .simple-chapters-dropdown {
-  width: 270px;
+  width: 280px;
+  max-width: calc(100vw - 2rem);
   padding: 0.5rem;
 }
 
@@ -825,6 +826,33 @@ ul {
   display: flex !important;
   flex-direction: column !important;
   gap: 0.18rem !important;
+}
+
+.simple-chapters-dropdown .dropdown-simple-list {
+  max-height: min(440px, calc(100vh - 110px));
+  max-height: min(440px, calc(100dvh - 110px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.25rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(180, 128, 30, 0.55) transparent;
+}
+
+.simple-chapters-dropdown .dropdown-simple-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.simple-chapters-dropdown .dropdown-simple-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.simple-chapters-dropdown .dropdown-simple-list::-webkit-scrollbar-thumb {
+  background: rgba(180, 128, 30, 0.5);
+  border-radius: 999px;
+}
+
+.simple-chapters-dropdown .dropdown-simple-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(91, 14, 22, 0.65);
 }
 
 .simple-dropdown-item {
@@ -924,9 +952,15 @@ ul {
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.05em;
+  line-height: 1.2;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-sizing: border-box;
   transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.3s ease, color 0.3s ease;
   cursor: pointer;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   text-decoration: none;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25), 0 0 10px rgba(212, 175, 55, 0.2);
 }
@@ -1040,7 +1074,9 @@ ul {
   max-width: 380px;
   padding: 1.5rem 1.5rem 2rem 1.5rem;
   max-height: 88vh;
+  max-height: 88dvh;
   overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .mobile-nav-root-list {
@@ -1053,7 +1089,7 @@ ul {
   margin: 0;
 }
 
-.mobile-nav-root-list>li>.mobile-link {
+.mobile-nav-root-list>li>.mobile-link:not(.btn-mobile-cta) {
   display: block;
   text-align: center;
   font-family: var(--font-heading, 'Cinzel', serif);
@@ -1062,7 +1098,7 @@ ul {
   color: var(--color-maroon);
   text-decoration: none;
   padding: 0.6rem 0;
-  transition: all 0.25s ease;
+  transition: color 0.25s ease;
 }
 
 .mobile-nav-root-list>li>.mobile-link:hover,
@@ -1145,7 +1181,13 @@ ul {
 }
 
 .mobile-accordion-body.open {
-  max-height: 420px;
+  max-height: min(50vh, 420px);
+  max-height: min(50dvh, 420px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.2rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(180, 128, 30, 0.55) transparent;
   opacity: 1;
 }
 
@@ -1267,13 +1309,23 @@ ul {
 }
 
 .mobile-cta-li {
-  margin-top: 0.6rem;
+  margin-top: 0.75rem;
   display: flex;
   justify-content: center;
+  width: 100%;
 }
 
+.mobile-nav-root-list>li>.mobile-link.btn-mobile-cta,
 .btn-mobile-cta {
-  padding: 0.8rem 2.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2.25rem;
+  min-width: 176px;
+  max-width: 100%;
+  white-space: nowrap;
+  box-sizing: border-box;
+  text-align: center;
   border: 1px solid var(--color-maroon);
   border-radius: 999px;
   background: linear-gradient(135deg, #FFE082 0%, #D4AF37 100%);
@@ -1281,8 +1333,16 @@ ul {
   font-family: 'Marcellus', serif;
   font-weight: 700;
   font-size: 1.05rem;
+  line-height: 1.2;
   letter-spacing: 0.05em;
+  text-decoration: none;
   box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mobile-nav-root-list>li>.mobile-link.btn-mobile-cta:active,
+.btn-mobile-cta:active {
+  transform: scale(0.98);
 }
 
 /* --- Hero Section --- */

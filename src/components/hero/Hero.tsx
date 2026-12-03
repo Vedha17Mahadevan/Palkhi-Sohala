@@ -26,7 +26,7 @@ export const Hero: React.FC = React.memo(() => {
       </div>
 
       <div className="hero-bg-overlay"></div>
-      
+
       {/* Desktop-only HTML image to ensure 100% of the artwork is visible without cropping */}
       <img
         src={getCloudinaryUrl('vk1', { width: 1400, dpr: false })}
@@ -40,26 +40,26 @@ export const Hero: React.FC = React.memo(() => {
         decoding="async"
         {...({ fetchpriority: 'high' } as any)}
       />
-      
+
       <div className="hero-container">
         {/* Left Side: Spacer so background deities in vk1 artwork are visible */}
         <div className="hero-deity-spacer"></div>
-        
+
         {/* Right Side: Devotional content */}
         <div className="hero-content-column load-delay-500">
           <div className="marathi-title-group">
             <h1 className="marathi-title-main">आषाढी</h1>
             <h1 className="marathi-title-sub">एकादशी</h1>
           </div>
-          
+
           <div className="devotional-chant">|| राम कृष्ण हरी, वासुदेव हरी ||</div>
-          
+
           <div className="hero-flourish-divider">
             <span className="flourish-line"></span>
             <span className="flourish-icon">✿</span>
             <span className="flourish-line"></span>
           </div>
-          
+
           <p className="hero-subtext-palkhi">A Guide to all Palkhis of Pandharpur</p>
         </div>
       </div>

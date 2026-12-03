@@ -3316,7 +3316,7 @@
 /* --- Values of Warkari Tradition (6 Cards) --- */
 .values-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2rem;
   margin-top: 1.5rem;
 }
@@ -4090,123 +4090,6 @@
   margin: 0 auto;
 }
 
-/* Responsiveness for Living Traditions Spreads */
-@media (max-width: 960px) {
-  .living-traditions-section .foundation-content-grid,
-  .living-traditions-section .foundation-content-grid.reverse-grid {
-    grid-template-columns: 1fr;
-    gap: 1.8rem;
-  }
-
-  .living-traditions-section .origins-foundation-spread {
-    padding: 1.8rem 1.6rem;
-  }
-
-  .editorial-blocks-grid-2,
-  .editorial-blocks-grid-3,
-  .ringan-rituals-dual-grid {
-    grid-template-columns: 1fr;
-    gap: 1.2rem;
-  }
-}
-
-@media (max-width: 640px) {
-  .living-traditions-section .origins-foundation-spread {
-    padding: 1.4rem 1.1rem;
-    border-radius: 14px;
-  }
-
-  .living-traditions-section .keepers-section-title {
-    font-size: 1.45rem;
-  }
-
-  .living-traditions-section .origins-lead-text {
-    font-size: 1.08rem;
-    line-height: 1.7;
-  }
-
-  .living-traditions-section .tradition-paragraph,
-  .living-traditions-section .profile-point-text {
-    font-size: 1rem;
-    line-height: 1.65;
-  }
-
-  .editorial-featured-media-wrap,
-  .dhava-featured-media-wrap,
-  .ringan-featured-media-wrap,
-  .rhythm-featured-media-wrap {
-    margin: 1.2rem auto 1.4rem auto;
-    gap: 0.6rem;
-  }
-
-  .editorial-featured-media-wrap .foundation-media-caption,
-  .dhava-featured-media-wrap .foundation-media-caption,
-  .ringan-featured-media-wrap .foundation-media-caption,
-  .rhythm-featured-media-wrap .foundation-media-caption {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.35rem;
-    padding: 0.65rem 0.95rem;
-  }
-
-  .editorial-blocks-grid-2,
-  .editorial-blocks-grid-3,
-  .ringan-rituals-dual-grid {
-    grid-template-columns: 1fr;
-    gap: 1.1rem;
-  }
-
-  .editorial-card,
-  .ritual-card {
-    padding: 1.15rem 1.25rem;
-  }
-
-  .editorial-narrative-block,
-  .dhava-narrative-block {
-    margin-top: 1.2rem;
-  }
-
-  .editorial-narrative-block .tradition-paragraph,
-  .dhava-narrative-block .tradition-paragraph {
-    font-size: 1.02rem;
-    line-height: 1.7;
-    margin-bottom: 1.1rem;
-  }
-
-  .editorial-concluding-block,
-  .editorial-closing-badge-wrap,
-  .dhava-closing-badge-wrap,
-  .ringan-concluding-box {
-    margin-top: 1.4rem;
-    padding-top: 1.1rem;
-  }
-
-  .warkari-timeline {
-    padding-left: 2.8rem;
-  }
-
-  .warkari-timeline-spine {
-    left: 1rem;
-  }
-
-  .timeline-icon-node {
-    left: -2.8rem;
-    width: 36px;
-    height: 36px;
-    font-size: 1rem;
-  }
-
-  .stage-card-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.4rem;
-  }
-
-  .timeline-stage-card {
-    padding: 1rem 1.1rem;
-  }
-}
-
 /* ================================================================= */
 /* UNIFIED EDITORIAL SYSTEM FOR LIVING TRADITIONS (CHAPTER 04)        */
 /* ================================================================= */
@@ -4329,20 +4212,22 @@
 .editorial-blocks-grid-2,
 .ringan-rituals-dual-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
   margin: 1.5rem auto;
   max-width: 980px;
   width: 100%;
+  box-sizing: border-box;
 }
 
 .editorial-blocks-grid-3 {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.4rem;
   margin: 1.5rem auto;
   max-width: 980px;
   width: 100%;
+  box-sizing: border-box;
 }
 
 .editorial-card,
@@ -4355,6 +4240,10 @@
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
 }
 
 .editorial-card:hover,
@@ -4567,6 +4456,147 @@
   line-height: 1.7;
   color: #3A1F1D;
   margin: 0;
+}
+
+/* Responsiveness for Living Traditions Spreads (placed after base rules) */
+@media (max-width: 1024px) {
+  .editorial-blocks-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .living-traditions-section .foundation-content-grid,
+  .living-traditions-section .foundation-content-grid.reverse-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.8rem;
+  }
+
+  .living-traditions-section .origins-foundation-spread {
+    padding: 1.8rem 1.5rem;
+    box-sizing: border-box;
+  }
+
+  .editorial-blocks-grid-2,
+  .editorial-blocks-grid-3,
+  .ringan-rituals-dual-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .living-traditions-section .origins-foundation-spread {
+    padding: 1.35rem 1.05rem;
+    border-radius: 14px;
+  }
+
+  .living-traditions-section .keepers-section-title {
+    font-size: 1.35rem;
+    line-height: 1.3;
+  }
+
+  .living-traditions-section .origins-lead-text {
+    font-size: 1.04rem;
+    line-height: 1.68;
+  }
+
+  .living-traditions-section .tradition-paragraph,
+  .living-traditions-section .profile-point-text {
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+
+  .editorial-featured-media-wrap,
+  .dhava-featured-media-wrap,
+  .ringan-featured-media-wrap,
+  .rhythm-featured-media-wrap {
+    margin: 1.2rem auto 1.4rem auto;
+    gap: 0.6rem;
+  }
+
+  .editorial-featured-media-wrap .foundation-media-caption,
+  .dhava-featured-media-wrap .foundation-media-caption,
+  .ringan-featured-media-wrap .foundation-media-caption,
+  .rhythm-featured-media-wrap .foundation-media-caption {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    padding: 0.65rem 0.95rem;
+  }
+
+  .editorial-blocks-grid-2,
+  .editorial-blocks-grid-3,
+  .ringan-rituals-dual-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin: 1.2rem auto;
+  }
+
+  .editorial-card,
+  .ritual-card {
+    padding: 1.15rem 1.15rem;
+  }
+
+  .editorial-card-title,
+  .ritual-title {
+    font-size: 1.06rem;
+    line-height: 1.35;
+  }
+
+  .editorial-card-desc,
+  .ritual-desc {
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+
+  .editorial-narrative-block,
+  .dhava-narrative-block {
+    margin-top: 1.2rem;
+  }
+
+  .editorial-narrative-block .tradition-paragraph,
+  .dhava-narrative-block .tradition-paragraph {
+    font-size: 1rem;
+    line-height: 1.68;
+    margin-bottom: 1.05rem;
+  }
+
+  .editorial-concluding-block,
+  .editorial-closing-badge-wrap,
+  .dhava-closing-badge-wrap,
+  .ringan-concluding-box {
+    margin-top: 1.35rem;
+    padding-top: 1.1rem;
+  }
+
+  .warkari-timeline {
+    padding-left: 2.65rem;
+  }
+
+  .warkari-timeline-spine {
+    left: 0.95rem;
+  }
+
+  .timeline-icon-node {
+    left: -2.65rem;
+    width: 34px;
+    height: 34px;
+    font-size: 0.95rem;
+  }
+
+  .stage-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .timeline-stage-card {
+    padding: 1rem 1.05rem;
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
 }
 
 /* --- Unobtrusive Floating Chapter Index Pill (Bottom Corner) --- */
@@ -4895,7 +4925,7 @@
 /* --- "Explore the Journey" 7 Chapter Preview Cards Grid --- */
 .journey-chapters-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2.2rem;
   margin-top: 2.4rem;
 }
@@ -6027,7 +6057,7 @@
 /* Artifact Showcase Grid */
 .museum-artifact-showcase-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 2rem;
   margin: 2.5rem 0;
 }

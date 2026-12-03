@@ -9,7 +9,7 @@ const tulsiSrcSet = getCloudinarySrcSet('tulsi', [480, 800, 1200]);
 export const SubchapterDevotions: React.FC = () => {
   return (
     <section id="subchapter-devotions-content" className="tradition-section tradition-origins-section chapter-origins-editorial living-traditions-section">
-      
+
       {/* Subtle Faded Heritage Margin Watermarks (Opacity ~3.5%) */}
       <div className="editorial-margin-watermark left" aria-hidden="true">
         <span className="watermark-flower">❀</span>
@@ -45,7 +45,7 @@ export const SubchapterDevotions: React.FC = () => {
               <h3 className="keepers-section-title">
                 Haripath, Kirtan and Harinam Sankirtan
               </h3>
-              
+
               <p className="origins-lead-text">
                 The long miles to Pandharpur are sustained not by physical endurance alone, but by three living pillars of devotional practice that accompany the pilgrims at every step of their journey.
               </p>
@@ -54,11 +54,11 @@ export const SubchapterDevotions: React.FC = () => {
             {/* Part B: Featured Prominent Visual & Documentary Caption Plaque */}
             <div className="editorial-featured-media-wrap">
               <div className="foundation-image-blend-wrapper">
-                <img 
-                  src={kirtanImg} 
+                <img
+                  src={kirtanImg}
                   srcSet={kirtanSrcSet}
                   sizes="(max-width: 768px) 92vw, 800px"
-                  alt="Kirtankar leading devotional singing accompanied by Warkaris participating in collective chanting" 
+                  alt="Kirtankar leading devotional singing accompanied by Warkaris participating in collective chanting"
                   className="foundation-blend-img"
                   loading="lazy"
                   decoding="async"
@@ -151,7 +151,7 @@ export const SubchapterDevotions: React.FC = () => {
               <h3 className="keepers-section-title">
                 Tulsi Vrindavan &amp; Symbols of Devotion
               </h3>
-              
+
               <p className="origins-lead-text">
                 One of the most revered and visually striking images of the Pandharpur Wari is that of Warkari women gracefully balancing miniature <strong>Tulsi Vrindavans</strong> upon their heads as they walk across the vast landscape of Maharashtra.
               </p>
@@ -160,11 +160,11 @@ export const SubchapterDevotions: React.FC = () => {
             {/* Part B: Featured Prominent Visual & Documentary Caption Plaque */}
             <div className="editorial-featured-media-wrap">
               <div className="foundation-image-blend-wrapper">
-                <img 
-                  src={tulsiImg} 
+                <img
+                  src={tulsiImg}
                   srcSet={tulsiSrcSet}
                   sizes="(max-width: 768px) 92vw, 800px"
-                  alt="Warkari women gracefully balancing Tulsi Vrindavans upon their heads accompanied by devotees with saffron flags" 
+                  alt="Warkari women gracefully balancing Tulsi Vrindavans upon their heads accompanied by devotees with saffron flags"
                   className="foundation-blend-img"
                   loading="lazy"
                   decoding="async"
