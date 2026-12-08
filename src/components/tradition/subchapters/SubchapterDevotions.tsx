@@ -1,5 +1,6 @@
 import React from 'react';
 import { getCloudinaryUrl, getCloudinarySrcSet } from '../../../config/cloudinary';
+import { useRouter } from '../../../context/NavigationContext';
 
 const kirtanImg = getCloudinaryUrl('Kirtan', { width: 900, dpr: false });
 const kirtanSrcSet = getCloudinarySrcSet('Kirtan', [480, 800, 1200]);
@@ -7,6 +8,7 @@ const tulsiImg = getCloudinaryUrl('tulsi', { width: 900, dpr: false });
 const tulsiSrcSet = getCloudinarySrcSet('tulsi', [480, 800, 1200]);
 
 export const SubchapterDevotions: React.FC = () => {
+  const { navigateTo } = useRouter();
   return (
     <section id="subchapter-devotions-content" className="tradition-section tradition-origins-section chapter-origins-editorial living-traditions-section">
 
@@ -109,6 +111,51 @@ export const SubchapterDevotions: React.FC = () => {
                 <p className="editorial-card-desc">
                   The continuous, choral chanting of sacred names—<em>“Gyanba-Tukaram”</em>, <em>“Ram Krishna Hari”</em>, and <em>“Vitthal-Vitthal”</em>. The repetitive cadence creates an acoustic wave that unifies the walking cadence of the crowd, helping devotees transcend bodily fatigue.
                 </p>
+              </div>
+            </div>
+
+            {/* Expanded Kirtan Forms: Warkari Kirtan Structure & Chakri Kirtan */}
+            <div className="kirtan-expansion-block">
+              <div className="kirtan-expansion-header">
+                <span className="origins-section-label">Traditions of Kirtan</span>
+                <h4 className="kirtan-sub-heading">Warkari Kirtan Structure &amp; Chakri Kirtan</h4>
+              </div>
+
+              <div className="editorial-blocks-grid-2">
+                <div className="editorial-card">
+                  <div className="editorial-card-header">
+                    <span className="editorial-card-ornament">❖</span>
+                    <h4 className="editorial-card-title">
+                      Warkari Kirtan Format <span className="editorial-card-marathi">(वारकरी कीर्तन)</span>
+                    </h4>
+                  </div>
+                  <p className="editorial-card-desc">
+                    Unlike solo theatrical Puranic discourses (<em>Naradiya Kirtan</em>), Warkari Kirtan is inherently collective and egalitarian. Accompanied by the <strong>Veena</strong>, <strong>Taal</strong> (cymbals), and <strong>Mridanga / Pakhawaj</strong>, the Kirtankar opens with the <em>Purvarang</em> (introducing a saint’s Abhang) and moves into the <em>Uttararang</em> (practical spiritual teaching and <em>Gavalan</em> dialogues)—while the entire congregation sings every refrain in unison. At the culmination of the Pandharpur Wari, this practice takes its celebratory closing form as <strong>Karlyacha Kirtan</strong> (see{' '}
+                    <button
+                      type="button"
+                      className="inline-chapter-crossref"
+                      onClick={() => {
+                        navigateTo('/tradition/arrival-and-seva');
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                      }}
+                    >
+                      Chapter 07
+                    </button>
+                    ).
+                  </p>
+                </div>
+
+                <div className="editorial-card">
+                  <div className="editorial-card-header">
+                    <span className="editorial-card-ornament">❖</span>
+                    <h4 className="editorial-card-title">
+                      Chakri Kirtan <span className="editorial-card-marathi">(चक्री कीर्तन)</span>
+                    </h4>
+                  </div>
+                  <p className="editorial-card-desc">
+                    Distinct from a seated discourse, <strong>Chakri Kirtan</strong> (and <em>Chakri Bhajan</em>) is a centuries-old participatory style preserved across regional Warkari lineages. Derived from <em>chakra</em> (circle), devotees and Kirtankars form a moving circular ring (<em>chakrakaar fer</em>), dancing and singing traditional cyclical Abhangs in accelerating rhythm with <em>Taal</em>, <em>Mridanga</em>, <em>Chiplya</em>, and <em>Dimdi</em>—creating an ecstatic communion where pilgrims feel Lord Pandurang Himself dancing in their midst.
+                  </p>
+                </div>
               </div>
             </div>
 

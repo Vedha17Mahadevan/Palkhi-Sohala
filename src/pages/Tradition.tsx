@@ -13,6 +13,7 @@ const SubchapterRituals = lazy(() => import('../components/tradition/subchapters
 const SubchapterDindi = lazy(() => import('../components/tradition/subchapters/SubchapterDindi'));
 const SubchapterDevotions = lazy(() => import('../components/tradition/subchapters/SubchapterDevotions'));
 const SubchapterArrivalSeva = lazy(() => import('../components/tradition/subchapters/SubchapterArrivalSeva'));
+const KartikiWaariSection = lazy(() => import('../components/tradition/KartikiWaariSection'));
 
 const CHAPTER_SECTIONS: Record<string, React.ReactNode> = {
   origins: <OriginsSection />,
@@ -22,6 +23,7 @@ const CHAPTER_SECTIONS: Record<string, React.ReactNode> = {
   'dindi-life': <SubchapterDindi />,
   'devotional-practices': <SubchapterDevotions />,
   'arrival-and-seva': <SubchapterArrivalSeva />,
+  'kartiki-wari': <KartikiWaariSection />,
 };
 
 const resolveChapterSlug = (path: string): string => {
@@ -33,6 +35,7 @@ const resolveChapterSlug = (path: string): string => {
   if (clean === '/tradition/dindi-life' || clean === '/tradition/living-traditions/dindi-life') return 'dindi-life';
   if (clean === '/tradition/devotional-practices' || clean === '/tradition/living-traditions/devotional-practices') return 'devotional-practices';
   if (clean === '/tradition/arrival-and-seva' || clean === '/tradition/living-traditions/arrival-and-seva') return 'arrival-and-seva';
+  if (clean === '/tradition/kartiki-wari' || clean.startsWith('/tradition/kartiki')) return 'kartiki-wari';
   
   if (clean.startsWith('/tradition/rituals')) return 'rituals';
   if (clean.startsWith('/tradition/dindi')) return 'dindi-life';

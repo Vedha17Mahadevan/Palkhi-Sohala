@@ -4458,11 +4458,140 @@
   margin: 0;
 }
 
+/* Bandhubhet Sibling Portrait Reference Strip */
+.sibling-portraits-strip {
+  max-width: 980px;
+  width: 100%;
+  margin: 1.6rem auto 0.6rem auto;
+  padding: 1.25rem 1.4rem;
+  background: rgba(253, 250, 243, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.sibling-strip-label {
+  display: block;
+  text-align: center;
+  font-family: var(--font-heading, 'Cinzel', serif);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7A141E;
+  margin-bottom: 1rem;
+}
+
+.sibling-portraits-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.sibling-portrait-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  background: rgba(255, 253, 248, 0.96);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 10px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.sibling-avatar-ring {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #D4AF37;
+  flex-shrink: 0;
+  background: #F5EFEB;
+}
+
+.sibling-avatar-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sibling-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sibling-name {
+  font-family: var(--font-heading, 'Cinzel', serif);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #5B0E16;
+  line-height: 1.25;
+}
+
+.sibling-origin {
+  font-family: var(--font-body, 'Crimson Text', serif);
+  font-size: 0.88rem;
+  color: #B45309;
+  line-height: 1.3;
+}
+
+/* Chapter 06 Kirtan Structure & Chakri Kirtan Subsection */
+.kirtan-expansion-block {
+  max-width: 980px;
+  width: 100%;
+  margin: 1.8rem auto 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px dashed rgba(212, 175, 55, 0.35);
+}
+
+.kirtan-expansion-header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.kirtan-sub-heading {
+  font-family: var(--font-heading, 'Cinzel', serif);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #5B0E16;
+  margin: 0.25rem 0 0 0;
+}
+
+.inline-chapter-crossref {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  font-weight: 700;
+  color: #7A141E;
+  text-decoration: underline;
+  text-decoration-color: rgba(212, 175, 55, 0.75);
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.inline-chapter-crossref:hover {
+  color: #B45309;
+}
+
+.editorial-featured-media-wrap .museum-placeholder-box {
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
 /* Responsiveness for Living Traditions Spreads (placed after base rules) */
 @media (max-width: 1024px) {
   .editorial-blocks-grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
+  }
+
+  .sibling-portraits-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -4549,6 +4678,19 @@
   .ritual-desc {
     font-size: 0.98rem;
     line-height: 1.65;
+  }
+
+  .sibling-portraits-strip {
+    padding: 1rem 0.95rem;
+  }
+
+  .sibling-portraits-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .kirtan-sub-heading {
+    font-size: 1.12rem;
   }
 
   .editorial-narrative-block,
@@ -5621,6 +5763,7 @@
 
 .nav-cell {
   flex: 1;
+  min-width: 0;
 }
 
 .nav-cell.center-cell {
@@ -5646,6 +5789,8 @@
   box-shadow: 0 6px 18px rgba(92, 6, 24, 0.05);
   transition: all 0.3s ease;
   max-width: 320px;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .btn-chapter-pagination:hover {
@@ -5680,6 +5825,18 @@
 .pagination-text-group {
   display: flex;
   flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.btn-chapter-pagination.prev .pagination-text-group {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.btn-chapter-pagination.next .pagination-text-group {
+  align-items: flex-end;
+  text-align: right;
 }
 
 .pagination-sub {
@@ -5696,10 +5853,11 @@
   font-size: 1rem;
   font-weight: 700;
   color: var(--color-maroon);
+  margin: 0;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  max-width: 200px;
+  max-width: 210px;
 }
 
 .btn-back-to-tradition-overview {
@@ -5739,11 +5897,20 @@
   .btn-chapter-pagination {
     max-width: 100%;
     width: 100%;
+    min-width: 0;
     justify-content: space-between;
+    gap: 0.85rem;
+    box-sizing: border-box;
   }
 
   .pagination-title {
-    max-width: none;
+    max-width: 100%;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: break-word;
+    line-height: 1.32;
+    font-size: 0.94rem;
   }
 }
 
@@ -9175,7 +9342,12 @@
 
   .btn-chapter-pagination {
     padding: 0.75rem 1rem;
+    gap: 0.75rem;
     font-size: 0.85rem;
+  }
+
+  .pagination-title {
+    font-size: 0.9rem;
   }
 
   .pagination-arrow-circle {
