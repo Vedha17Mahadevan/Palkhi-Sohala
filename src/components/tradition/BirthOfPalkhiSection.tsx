@@ -130,7 +130,7 @@ export const BirthOfPalkhiSection: React.FC = () => {
                 <div className="profile-point">
                   <span className="point-bullet-ornament">•</span>
                   <p className="profile-point-text">
-                    Haibat Baba was a Deshmukh from the village of in the Satara district of Maharashtra. It was through his inspiration and efforts that the Palkhi procession gained special significance and became more organized. Even today, the Wari tradition continues to be a matter of deep faith for people from all sections of society.
+                    Haibat Baba (Haibatravbaba Arphalkar) was a Deshmukh from the village of Arphal in the Satara district of Maharashtra. It was through his inspiration and efforts that the Palkhi procession gained special significance and became more organized. Even today, the Wari tradition continues to be a matter of deep faith for people from all sections of society.
                   </p>
                 </div>
                 <div className="profile-point">

@@ -25,6 +25,7 @@ export const ChapterHeroCarousel: React.FC<ChapterHeroCarouselProps> = ({ curren
     if (clean.startsWith('/tradition/dindi')) return 5;
     if (clean.startsWith('/tradition/devotional')) return 6;
     if (clean.startsWith('/tradition/arrival')) return 7;
+    if (clean.startsWith('/tradition/kartiki')) return 8;
 
     const exactIdx = ALL_WARI_DESTINATIONS.findIndex(dest => dest.path === clean);
     return exactIdx !== -1 ? exactIdx : 0;

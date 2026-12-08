@@ -70,6 +70,9 @@ export const ROUTE_HERO_ASSETS: Record<string, string[]> = {
   '/tradition/arrival-and-seva': [
     getCloudinaryUrl('pilgrims', { width: 800, dpr: false }),
   ],
+  '/tradition/kartiki-wari': [
+    '/images/Chapter/Alandi%20Waari%20at%20Dnyaneshwar%20Temple.png',
+  ],
   '/tradition/living-traditions/rituals': [
     getCloudinaryUrl('Ringan', { width: 800, dpr: false }),
   ],

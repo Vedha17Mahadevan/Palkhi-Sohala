@@ -3,6 +3,7 @@ import { getCloudinaryUrl, getCloudinarySrcSet } from '../../../config/cloudinar
 
 const chandrabhagaImg = getCloudinaryUrl('pilgrims', { width: 900, dpr: false });
 const chandrabhagaSrcSet = getCloudinarySrcSet('pilgrims', [480, 800, 1200]);
+const pandharpurDuskImg = '/images/Chapter/Pandharpur%20Wari%20at%20Dusk.png';
 const sevaImg = getCloudinaryUrl('seva', { width: 900, dpr: false });
 const sevaSrcSet = getCloudinarySrcSet('seva', [480, 800, 1200]);
 
@@ -106,7 +107,113 @@ export const SubchapterArrivalSeva: React.FC = () => {
         </div>
 
         {/* ========================================================================= */}
-        {/* SECTION 2: SEVA – SERVING FELLOW WARKARIS                                  */}
+        {/* SECTION 02: PANCH RAATRI – THE SACRED OBSERVANCES AT PANDHARPUR           */}
+        {/* ========================================================================= */}
+        <div className="origins-foundation-spread" id="section-panch-raatri">
+          <div className="foundation-spread-corner tl">❦</div>
+          <div className="foundation-spread-corner tr">❦</div>
+          <div className="foundation-spread-corner bl">❦</div>
+          <div className="foundation-spread-corner br">❦</div>
+
+          <div className="editorial-section-flow">
+            <div className="editorial-intro-block">
+              <span className="origins-section-label">Section 02 • The Five-Night Culmination</span>
+              <h3 className="keepers-section-title">
+                Panch Raatri – The Sacred Observances at Pandharpur
+              </h3>
+
+              <p className="origins-lead-text">
+                Reaching Pandharpur on Ashadhi Ekadashi marks the midpoint, not the close, of the Wari’s spiritual immersion. The sacred five-night stay that follows guides millions of Warkaris from Ekadashi awakening through a joyous communal conclusion (<em>Sangata</em>).
+              </p>
+            </div>
+
+            <div className="editorial-featured-media-wrap">
+              <div className="foundation-image-blend-wrapper">
+                <img
+                  src={pandharpurDuskImg}
+                  alt="Silver Palkhi procession gathered before illuminated Sri Vitthal Temple Mahadwar at dusk in Pandharpur"
+                  className="foundation-blend-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="blend-gold-border"></div>
+              </div>
+              <div className="foundation-media-caption">
+                <span className="caption-tag">Documentary Archive • Section 02</span>
+                <p className="caption-desc">
+                  Evening devotion and sacred Palkhi gathering before Sri Vitthal Mandir Mahadwar during the Pandharpur culmination.
+                </p>
+              </div>
+            </div>
+
+            <div className="editorial-blocks-grid-2">
+              <div className="editorial-card">
+                <div className="editorial-card-header">
+                  <span className="editorial-card-ornament">❖</span>
+                  <h4 className="editorial-card-title">
+                    Panch Raatri <span className="editorial-card-marathi">(पंचरात्री)</span>
+                  </h4>
+                </div>
+                <p className="editorial-card-desc">
+                  Across the five sacred nights observed in Pandharpur (<strong>Panch Raatri</strong>, spanning the festival culmination from Ashadhi Ekadashi through Ashadhi Pournima), the temple town becomes an unbroken sanctuary of <em>Namasmarana</em>, night vigils (<em>Jagran</em>), and Kirtan. Honoring an ancient spiritual vow celebrated in saint literature, devotees dwell in simplicity along the temple precincts and the sandy <em>Valvanta</em> riverbanks.
+                </p>
+              </div>
+
+              <div className="editorial-card">
+                <div className="editorial-card-header">
+                  <span className="editorial-card-ornament">❖</span>
+                  <h4 className="editorial-card-title">
+                    Guru Purnima &amp; Sant Bhet <span className="editorial-card-marathi">(गुरुपौर्णिमा व संत भेट)</span>
+                  </h4>
+                </div>
+                <p className="editorial-card-desc">
+                  On <strong>Ashadhi Pournima (Guru Purnima)</strong>, Warkaris honor the living <em>Guru–Shishya</em> lineage of Maharashtra’s saints. At dawn, hundreds of saints’ Palkhis gather at <strong>Gopalpur</strong> (~2 km from Pandharpur) for <em>Gopalkala</em> before the saints’ Padukas visit the Sri Vitthal–Rukmini Temple for <strong>Sant Bhet</strong>—the emotional farewell communion with Lord Vitthal before departing homeward.
+                </p>
+              </div>
+
+              <div className="editorial-card">
+                <div className="editorial-card-header">
+                  <span className="editorial-card-ornament">❖</span>
+                  <h4 className="editorial-card-title">
+                    Pandurang Paduka <span className="editorial-card-marathi">(पांडुरंग पादुका)</span>
+                  </h4>
+                </div>
+                <p className="editorial-card-desc">
+                  Distinct from the saints’ Padukas carried into Pandharpur by Palkhis (Chapter 03), <strong>Lord Pandurang’s own silver Padukas</strong>—preserved for nearly four centuries in the Pandharpur Haridas lineage—anchor the closing observances. Placed atop the head of the designated Haridas <em>mankari</em> and carried on the shoulders of Sant Namdev’s descendants, these sacred Padukas lead the ceremonial procession into the main temple hall.
+                </p>
+              </div>
+
+              <div className="editorial-card">
+                <div className="editorial-card-header">
+                  <span className="editorial-card-ornament">❖</span>
+                  <h4 className="editorial-card-title">
+                    Karlyacha Kirtan &amp; Kaalyacha Wada <span className="editorial-card-marathi">(काल्याचे कीर्तन – सांगता)</span>
+                  </h4>
+                </div>
+                <p className="editorial-card-desc">
+                  The ceremonial conclusion (<strong>Sangata</strong> / <em>Mahadwar Kala</em>) unfolds with <strong>Karlyacha (Kaalyacha) Kirtan</strong> commemorating Lord Krishna’s unifying <em>Gopalkala</em> pastime. After Kirtan in the Vitthal Temple Sabhamandap and breaking earthen pots of curd and puffed rice (<em>lahya</em>), the Paduka procession returns through Pandharpur to <strong>Kaalyacha Wada</strong> (Haridas Wada), where consecrated prasad is shared to bring the pilgrimage to a joyous close.
+                </p>
+              </div>
+            </div>
+
+            <div className="editorial-closing-badge-wrap text-center" style={{ marginTop: '1.2rem', borderTop: 'none', paddingTop: 0 }}>
+              <div className="foundation-era-inline-badge centered">
+                <span className="era-badge-dot">●</span>
+                <span className="era-badge-text">Ekadashi to Pournima • Sant Bhet &amp; Mahadwar Kala</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Decorative Separator */}
+        <div className="origins-decorative-separator" aria-hidden="true">
+          <span className="separator-line"></span>
+          <span className="separator-motif">❖</span>
+          <span className="separator-line"></span>
+        </div>
+
+        {/* ========================================================================= */}
+        {/* SECTION 03: SEVA – SERVING FELLOW WARKARIS                                */}
         {/* ========================================================================= */}
         <div className="origins-foundation-spread" id="section-seva">
           <div className="foundation-spread-corner tl">❦</div>
@@ -117,7 +224,7 @@ export const SubchapterArrivalSeva: React.FC = () => {
           <div className="editorial-section-flow">
             {/* Part A: Section Label, Heading & Full-Width Introduction */}
             <div className="editorial-intro-block">
-              <span className="origins-section-label">Section 02 • Unconditional Fellowship</span>
+              <span className="origins-section-label">Section 03 • Unconditional Fellowship</span>
               <h3 className="keepers-section-title">
                 Seva – Serving Fellow Warkaris
               </h3>
