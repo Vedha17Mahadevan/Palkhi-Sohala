@@ -15,7 +15,7 @@
     "traditionalDeparture": "Jyeshtha Vadya Ashtami (traditional)",
     "indicativeRoute": "Alandi–Pune–Saswad–Jejuri–Lonand–Phaltan–Natepute–Malshiras–Velapur–Wakhari–Pandharpur",
     "palkhiImage": "dnyaneshwar",
-    "saintImage": "dnyaneshwar"
+    "saintImage": "dnyaneshwar sant"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "traditionalDeparture": "Jyeshtha Vadya Saptami (traditional)",
     "indicativeRoute": "Dehu–Akurdi–Pune–Loni Kalbhor–Yavat–Baramati–Indapur–Akluj–Wakhari–Pandharpur",
     "palkhiImage": "tukaram",
-    "saintImage": "tukaram"
+    "saintImage": "tukaram sant"
   },
   {
     "id": 3,
@@ -51,7 +51,7 @@
     "traditionalDeparture": "Jyeshtha Shuddha Pournima (traditional)",
     "indicativeRoute": "Trimbakeshwar towards Nashik–Ahmednagar belt and onward to Pandharpur; exact annual route requires sansthan confirmation.",
     "palkhiImage": "nivruttinath",
-    "saintImage": "nivruttinath"
+    "saintImage": "nivruttinath sant"
   },
   {
     "id": 4,
@@ -69,7 +69,7 @@
     "traditionalDeparture": "Jyeshtha Vadya Dwadashi (traditional)",
     "indicativeRoute": "Saswad–Jejuri/Phaltan belt–Pandharpur; annual halt pattern to be verified.",
     "palkhiImage": "sopankaka",
-    "saintImage": "sopankaka"
+    "saintImage": "sopankaka sant"
   },
   {
     "id": 5,
@@ -87,7 +87,7 @@
     "traditionalDeparture": "Jyeshtha Shuddha Pratipada (traditional)",
     "indicativeRoute": "Mehun–Marathwada/western Maharashtra corridor–Pandharpur; confirm current official route.",
     "palkhiImage": "muktabai",
-    "saintImage": "muktabai"
+    "saintImage": "muktabai sant"
   },
   {
     "id": 6,
@@ -123,7 +123,7 @@
     "traditionalDeparture": "Jyeshtha Vadya Saptami (traditional)",
     "indicativeRoute": "Paithan–Beed/Ahilyanagar–Solapur region–Pandharpur; exact halts require sansthan confirmation.",
     "palkhiImage": "eknath",
-    "saintImage": "eknath"
+    "saintImage": "eknath sant"
   },
   {
     "id": 8,
@@ -213,7 +213,7 @@
     "traditionalDeparture": "Varies annually",
     "indicativeRoute": "Narsi Namdev–Marathwada–Pandharpur; exact palkhi identity and route should be confirmed with the local sansthan.",
     "palkhiImage": "namdev",
-    "saintImage": "namdev"
+    "saintImage": "namdev sant"
   },
   {
     "id": 13,
