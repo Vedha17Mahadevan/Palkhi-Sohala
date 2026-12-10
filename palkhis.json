@@ -140,7 +140,7 @@
     "historicalNote": "One of two Bahinabai-linked departures documented in Wari tradition.",
     "traditionalDeparture": "Jyeshtha Vadya Ashtami (traditional)",
     "indicativeRoute": "Degav Rangari–Pandharpur; detailed annual halts require local trust confirmation.",
-    "palkhiImage": "",
+    "palkhiImage": "bahina palkhi",
     "saintImage": "bahinabai-degav-rangari"
   },
   {
@@ -194,8 +194,8 @@
     "historicalNote": "Large long-distance palkhi associated with Shri Gajanan Maharaj Sansthan.",
     "traditionalDeparture": "Annual schedule announced by sansthan",
     "indicativeRoute": "Shegaon–Marathwada–Pandharpur; route is issued annually by the sansthan.",
-    "palkhiImage": "",
-    "saintImage": ""
+    "palkhiImage": "gajanan palkhi",
+    "saintImage": "gajanan"
   },
   {
     "id": 12,
@@ -248,7 +248,7 @@
     "historicalNote": "Shorter regional palkhi from Sant Savata Mali’s associated shrine village.",
     "traditionalDeparture": "Varies annually",
     "indicativeRoute": "Aran–Pandharpur.",
-    "palkhiImage": "",
+    "palkhiImage": "savta palkhi",
     "saintImage": "savata-mali"
   },
   {
